@@ -38,3 +38,6 @@ Every result will record exact generator, theme/plugin, language runtime, depend
 4. Keep build performance separate from the performance of deployed pages.
 5. Never combine measurements from different hardware profiles into one ranking.
 
+## Reproducing the planned comparison
+
+Start with the [candidate registry](data/participants.yml) and [version policy](docs/version-policy.md). Use the [workload definition](docs/workload.md) to create the same inputs for each tool, then apply the [measurement plan](docs/measurement-plan.md). The [tool landscape](docs/tool-landscape.md) explains the selection.
